@@ -1,10 +1,13 @@
 [workspace]
 members = [
     "qudag-core",
-    "ruv-fann-wasm", 
+    "ruv-fann-wasm",
     "neural-mesh",
     "daa-swarm",
     "synaptic-mesh-cli",
+]
+exclude = [
+    "ruv-FANN",
 ]
 resolver = "2"
 

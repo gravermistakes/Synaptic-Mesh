@@ -13,9 +13,6 @@ categories = ["algorithms", "concurrency", "simulation"]
 # Core QuDAG integration
 qudag-core = { path = "../qudag-core" }
 
-# Neural mesh integration
-neural-mesh = { path = "../neural-mesh" }
-
 # Async runtime
 tokio = { version = "1.0", features = ["full"] }
 futures = "0.3"
